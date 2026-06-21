@@ -12,6 +12,7 @@
   "dependencies": {
     "@react-three/fiber": "^9.1.2",
     "@types/three": "^0.177.0",
+    "@vercel/analytics": "^2.0.1",
     "framer-motion": "^12.18.1",
     "gsap": "^3.13.0",
     "lucide-react": "^0.468.0",
